@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "t9-knowledge"
+version = "0.1.0"
+description = "Local file lookup and source-linked project memory"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+t9k = "t9k.cli:main"
+
+[tool.setuptools]
+packages = ["t9k"]

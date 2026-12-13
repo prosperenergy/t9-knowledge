@@ -1,0 +1,11 @@
+{
+  "DEMO": [
+    {
+      "path": "/example/local-documents/handoff-note.md",
+      "title": "Example handoff decision",
+      "date": "2026-01-15",
+      "link": "https://example.com/handoff",
+      "topic": "shipping-proof"
+    }
+  ]
+}
